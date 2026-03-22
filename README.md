@@ -155,3 +155,4 @@ start .\tests\test_report.html
 ```
 
 This command launches `test_report.html` in your system’s default web browser (Chrome, Edge, etc.). No additional server is required because the report is self‑contained.
+# Vericlassify
