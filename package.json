@@ -1,0 +1,39 @@
+{
+  "name": "vericlasify",
+  "version": "1.0.0",
+  "description": "Blockchain Git Protection",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js",
+    "ai": "python classifier_api.py",
+    "ganache": "ganache-cli",
+    "dev": "start cmd /k \"ganache-cli\" && start cmd /k \"node server.js\" && python classifier_api.py",
+    "ui": "node server.js",
+    "postinstall": "patch-package"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10",
+    "chalk": "^4.1.2",
+    "clear": "^0.1.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "figlet": "^1.6.0",
+    "hidefile": "^3.0.0",
+    "inquirer": "^8.2.5",
+    "merkle-calendar": "^1.0.0",
+    "merkletreejs": "^0.3.9",
+    "ora": "^5.4.1",
+    "simple-git": "^3.19.1",
+    "touch": "^3.1.0",
+    "underscore": "^1.13.6",
+    "uuid": "^9.0.0",
+    "web3": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "patch-package": "^8.0.1"
+  }
+}

@@ -1,0 +1,10 @@
+config.json
+node_modules/
+package-lock.json
+merkles/merkleCalendar.json
+merkles/storageGroup.json
+*.log
+.env
+.DS_Store
+uploads/
+results/
